@@ -19,7 +19,7 @@ I am a passionate creator blending the understanding of human behavior with inte
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Centrum Sleja](https://centrumsleja.pl/)** | A web portal for Streamers project I am currently working on. | `HTML5` `JS` |
+| **[Centrum Sleja](https://centrumsleja.pl/)** | A web portal for Streamers project I am currently working on. | `HTML5` `JS` `JSX`  |
 | **[Notch Rework](https://www.spigotmc.org/resources/notch-rework-1-17-1-21.95388/)** | Minecraft Spigot plugin reworking Notch mechanics for 1.17-1.21. | `Java` |
 
 ---
