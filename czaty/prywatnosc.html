@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Czaty – polityka prywatności</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1d1d1f; }
+  h2 { margin-top: 1.8em; }
+  a { color: #5b3fd1; }
+  .small { color: #777; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Polityka prywatności – Czaty</h1>
+<p class="small">Obowiązuje od 2 grudnia 2026 r.</p>
+
+<p>Czaty to wtyczka do OBS Studio, która wyświetla w jednym panelu czat z Twitch, YouTube, Kick i TikTok oraz pozwala na
+nim pisać i moderować. Ta polityka opisuje, jakie dane wtyczka przetwarza i co się z nimi dzieje.</p>
+
+<h2>Gdzie działa wtyczka</h2>
+<p>Wtyczka działa wyłącznie na komputerze użytkownika, wewnątrz programu OBS Studio. Autor wtyczki nie prowadzi żadnego
+serwera, który odbierałby dane użytkowników. Wtyczka łączy się bezpośrednio z serwerami platform, z których czat jest
+wyświetlany.</p>
+
+<h2>Jakie dane są przetwarzane</h2>
+<ul>
+  <li><strong>Tokeny dostępu</strong> uzyskane po zalogowaniu przez oficjalne strony logowania Twitch, Google (YouTube)
+    i Kick. Są zapisywane wyłącznie lokalnie, w folderze ustawień OBS, zaszyfrowane mechanizmem systemu Windows (DPAPI).</li>
+  <li><strong>Nazwa i identyfikator zalogowanego konta</strong> – do pokazania, kto jest zalogowany, oraz do wysyłania
+    wiadomości i moderacji.</li>
+  <li><strong>Wiadomości czatu</strong> transmisji na żywo (autor, treść, czas) – tylko wyświetlane w panelu OBS
+    i trzymane w pamięci do zamknięcia programu. Nie są zapisywane na dysku ani nigdzie wysyłane.</li>
+  <li><strong>Ustawienia</strong> wtyczki (np. nazwy kanałów) – zapisywane lokalnie.</li>
+</ul>
+
+<h2>Dane z Google / YouTube</h2>
+<p>Po zalogowaniu kontem Google wtyczka używa YouTube Data API wyłącznie, aby:</p>
+<ul>
+  <li>znaleźć aktywną transmisję na żywo zalogowanego kanału lub wskazanej transmisji,</li>
+  <li>pobierać wiadomości jej czatu i wyświetlać je w OBS,</li>
+  <li>wysyłać wiadomości napisane przez użytkownika,</li>
+  <li>usuwać wiadomości oraz nakładać timeouty i bany – tylko na wyraźne polecenie użytkownika.</li>
+</ul>
+<p>Korzystanie przez Czaty z informacji otrzymanych z interfejsów API Google i ich przekazywanie do innych aplikacji
+jest zgodne z <a href="https://developers.google.com/terms/api-services-user-data-policy">zasadami dotyczącymi danych
+użytkownika w usługach interfejsu API Google</a>, w tym z wymaganiami dotyczącymi ograniczonego użytkowania (Limited Use).
+Dane z Google nie są sprzedawane, nie są używane do reklam ani przekazywane osobom trzecim, a autor wtyczki nie ma
+do nich dostępu.</p>
+
+<h2>Usługi zewnętrzne</h2>
+<p>Wtyczka łączy się z serwerami Twitch, Google/YouTube i Kick, a w przypadku TikTok – z usługą Euler Stream
+(eulerstream.com), która dostarcza publiczne wiadomości czatu transmisji TikTok LIVE. Do tych usług stosują się ich
+własne polityki prywatności.</p>
+
+<h2>Usunięcie danych i cofnięcie dostępu</h2>
+<ul>
+  <li>Przycisk „Wyloguj” w ustawieniach wtyczki usuwa zapisane tokeny danej platformy.</li>
+  <li>Odinstalowanie wtyczki i usunięcie folderu <code>%APPDATA%\obs-studio\plugin_config\obs-czaty</code> usuwa
+    wszystkie jej dane.</li>
+  <li>Dostęp można też cofnąć na stronach platform: Google –
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, Twitch – Ustawienia →
+    Połączenia, Kick – Ustawienia → Połączenia.</li>
+</ul>
+
+<h2>Kontakt</h2>
+<p>Pytania dotyczące prywatności: <a href="mailto:grzeborowicz@gmail.com">grzeborowicz@gmail.com</a></p>
+
+<p><a href="index.html">← Czaty – strona główna</a></p>
+</body>
+</html>
